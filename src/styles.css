@@ -9,3 +9,11 @@
 @media(max-width:780px){.hub{display:block;padding:2rem 1rem}.hub-hero{min-height:46svh}.hub-hero h1{margin:auto 0 1rem}.game-menu{min-height:0;grid-template-columns:1fr}.game-choice{min-height:330px}.henyo-setup{display:block}.henyo-setup>section{min-height:48svh}.hub-header{grid-template-columns:1fr auto}.hub-header span{display:none}.secret-word h1{font-size:clamp(3.5rem,18vw,7rem)}}
 .value-generator{margin:.5rem 0 1rem;padding:1rem;display:grid;grid-template-columns:1fr 1fr;gap:.65rem 1rem;border:1px solid var(--line)}.value-generator legend{padding:0 .35rem;font-weight:900}.value-generator label{font-size:.78rem}.value-generator input{max-width:none}.value-generator button{grid-column:1/-1;background:transparent}.value-generator>small{grid-column:1/-1;color:#625d54;line-height:1.4}
 @media(max-width:780px){.value-generator{grid-template-columns:1fr}.value-generator button,.value-generator>small{grid-column:1}}
+
+.value-generator [hidden]{display:none}
+.value-generator .top-toggle{grid-column:1/-1;display:flex;align-items:center;gap:.6rem;cursor:pointer;margin:.4rem 0}
+.value-generator #fix-top{width:1.15rem;height:1.15rem;min-height:0;margin:0;padding:0;accent-color:currentColor}
+#top-fields{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+#top-fields input{width:100%;min-width:0;margin-top:.3rem}
+#top-note{grid-column:1/-1;line-height:1.45;color:#625d54}
+@media(max-width:520px){#top-fields{grid-template-columns:1fr}}
